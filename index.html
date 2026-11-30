@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vikibhai Tank – E-commerce Executive</title>
+<meta name="description" content="E-commerce Executive in Surat, India. Etsy, eBay, Shopify and Amazon Global store management, social media and performance marketing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#3347FF;--lemon:#E9FF70;--paper:#F5F5FB;--card:#FFFFFF;--ink:#0D0F2B;--mute:#4A4D70;--line:#DADCEF;--soft:#E6E4FF;--accent:#3347FF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0C0E22;--card:#161936;--ink:#F1F2FF;--mute:#A9ACD2;--line:#2A2E57;--soft:#232757;--accent:#9AA8FF}}
+:root[data-theme="dark"]{--paper:#0C0E22;--card:#161936;--ink:#F1F2FF;--mute:#A9ACD2;--line:#2A2E57;--soft:#232757;--accent:#9AA8FF}
+*{box-sizing:border-box}
+html{background:var(--blue);scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Bricolage Grotesque','DM Sans',system-ui,sans-serif;margin:0;line-height:1.08;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lemon);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800;max-width:16ch}
+.lead{color:var(--mute);max-width:56ch;margin:16px 0 0}
+
+/* hero */
+.hero{background:var(--blue);color:#fff;padding:0 0 88px;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;padding:26px 0 64px}
+.logo{font:800 21px 'Bricolage Grotesque',sans-serif;text-decoration:none}
+nav div{display:flex;gap:26px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;opacity:.88}nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.hgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(42px,6.4vw,84px);font-weight:800;letter-spacing:-.035em}
+.hero p{font-size:19px;max-width:48ch;margin:24px 0 32px;color:#E4E7FF}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--lemon);color:#0D0F2B}.b2{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.stage{position:relative;max-width:400px;margin:0 auto;width:100%}
+.stage::before{content:"";position:absolute;inset:28px -18px -18px 28px;background:var(--lemon);border-radius:200px 200px 28px 28px}
+.stage img{position:relative;display:block;width:100%;aspect-ratio:1/1.1;object-fit:cover;border-radius:200px 200px 28px 28px;background:var(--soft)}
+
+/* listing anatomy */
+.anat{margin-top:-56px;position:relative;z-index:2}
+.listing{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:32px;display:grid;grid-template-columns:1fr 1.2fr;gap:40px;box-shadow:0 24px 60px -30px rgba(13,15,43,.45)}
+.listing h2{font-size:clamp(26px,3vw,36px);max-width:none}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.tab{font:500 15px 'DM Sans',sans-serif;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.panel{background:var(--soft);border-radius:20px;padding:28px;min-height:190px}
+.panel h3{font-size:24px;font-weight:700;margin-bottom:10px}
+.panel p{margin:0;color:var(--mute)}
+.markets{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:20px}
+.markets span{font:700 15px 'Bricolage Grotesque',sans-serif;padding:7px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
+
+/* about */
+.agrid{display:grid;grid-template-columns:1.2fr 1fr;gap:56px}
+.facts{margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.facts div{padding:16px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:14px;color:var(--mute)}.facts dd{margin:2px 0 0;font-weight:500}
+.about p{margin:20px 0 0;max-width:58ch}
+
+/* services */
+.svc{background:var(--soft)}
+.bento{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;margin-top:44px}
+.sc{background:var(--card);border-radius:28px;padding:32px;border:1px solid var(--line)}
+.sc.big{grid-row:span 2;background:var(--blue);color:#fff;border-color:var(--blue)}
+.sc h3{font-size:clamp(24px,2.4vw,32px);font-weight:700;margin-bottom:14px}
+.sc.big h3{font-size:clamp(30px,3.4vw,44px)}
+.sc ul{margin:0;padding-left:20px;color:var(--mute)}.sc.big ul{color:#E4E7FF;font-size:18px}
+.sc li{margin:0 0 8px}
+
+/* process */
+.steps{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--blue);padding-top:18px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--lemon);color:#0D0F2B;font:800 17px 'Bricolage Grotesque',sans-serif;margin-bottom:14px}
+.steps h3{font-size:22px;font-weight:700;margin-bottom:6px}.steps p{margin:0;color:var(--mute);font-size:16px}
+
+/* experience */
+.job{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;margin-top:44px;padding-top:36px;border-top:2px solid var(--ink)}
+.job h3{font-size:32px;font-weight:800}.job .meta{color:var(--mute);margin-top:8px}
+.job ul{margin:0;padding:0;list-style:none}
+.job li{padding:0 0 18px 28px;position:relative}
+.job li::before{content:"";position:absolute;left:0;top:11px;width:12px;height:12px;border-radius:50%;background:var(--blue)}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.skills span{padding:10px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:500;font-size:16px}
+
+/* contact */
+.contact{background:var(--blue);color:#fff;padding:96px 0 40px}
+.contact h2{max-width:14ch}.contact p{color:#E4E7FF;max-width:50ch;margin:18px 0 32px}
+.foot{margin-top:64px;padding-top:24px;border-top:1px solid rgba(255,255,255,.3);font-size:14px;color:#D2D7FF}
+
+
+/* numbers */
+.nums{padding:80px 0 0}
+.numg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.numg b{display:block;font:800 clamp(44px,6.4vw,84px)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.04em;color:var(--accent)}
+.numg span{display:block;margin-top:8px;color:var(--mute)}
+/* case study */
+.case h2{max-width:20ch}
+.cgrid{display:grid;grid-template-columns:1fr 1.35fr;gap:48px;margin-top:44px;align-items:start}
+.ctext h3{font-size:22px;font-weight:700;margin:26px 0 6px}.ctext h3:first-of-type{margin-top:18px}
+.ctext p{margin:0;color:var(--mute)}.ctext .who{color:var(--ink);font-weight:500}
+.shot{margin:0}.shot img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line)}
+.shot figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.tiles div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.tiles b{display:block;font:800 clamp(30px,3.6vw,44px)/1.05 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em;color:var(--accent)}
+.tiles span{display:block;margin-top:6px;font-size:15px;color:var(--mute)}
+/* audit */
+.audit{padding:0 0 96px}
+.abox{background:var(--lemon);color:#0D0F2B;border-radius:32px;padding:48px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center;max-width:1072px}
+.abox h2{max-width:14ch}.abox p{margin:14px 0 0;max-width:46ch}
+.abox .btns{flex-direction:column;align-items:stretch;text-align:center}
+.wa{background:#0D0F2B;color:#fff}.b3{border:1.5px solid #0D0F2B;color:#0D0F2B}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;gap:8px;align-items:center;background:#25D366;color:#06210F;padding:12px 18px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;box-shadow:0 10px 28px -8px rgba(0,0,0,.5)}
+.fab svg{width:20px;height:20px}
+.btn svg{width:20px;height:20px;vertical-align:-4px;margin-right:8px;fill:none;stroke:currentColor;stroke-width:2}
+.contact{padding-bottom:96px}
+
+/* one entrance: hero photo */
+@media (prefers-reduced-motion:no-preference){.stage{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(24px)}}}
+
+@media (max-width:860px){.cgrid,.abox{grid-template-columns:1fr}.tiles{grid-template-columns:1fr 1fr}.abox{padding:32px 24px}
+section{padding:72px 0}.hgrid,.listing,.agrid,.job{grid-template-columns:1fr;gap:32px}
+.bento{grid-template-columns:1fr}.sc.big{grid-row:auto}.steps{grid-template-columns:1fr 1fr}
+nav{padding-bottom:40px}.anat{margin-top:-40px}.listing{padding:24px}
+}
+@media (max-width:480px){.numg{grid-template-columns:1fr}.steps{grid-template-columns:1fr}nav div{gap:18px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">Vikibhai Tank</a>
+      <div><a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+    </nav>
+    <div class="hgrid" id="top">
+      <div>
+        <h1>I run your online store, from listing to ad.</h1>
+        <p>E-commerce Executive with 3 years of hands-on experience across Etsy, eBay, Shopify and Amazon Global, backed by social media and performance marketing. Based in Surat, working US hours.</p>
+        <div class="btns">
+          <a class="btn b1" href="mailto:tankviki8454@gmail.com">Hire me</a>
+          <a class="btn b2" href="#audit">Get a free store audit</a>
+        </div>
+      </div>
+      <div class="stage"><img src="data:image/jpeg;base64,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" alt="Portrait of Vikibhai Tank" width="420" height="420"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="anat" style="padding:0">
+  <div class="wrap">
+    <div class="listing">
+      <div>
+        <h2>What goes into a listing that sells</h2>
+        <p class="lead">Pick a part to see what I handle on every store I manage.</p>
+        <div class="markets"><span>Etsy</span><span>eBay</span><span>Shopify</span><span>Amazon Global</span></div>
+      </div>
+      <div>
+        <div class="tabs" role="tablist" aria-label="Listing parts">
+          <button class="tab" role="tab" aria-selected="true" data-i="0">Title and keywords</button>
+          <button class="tab" role="tab" aria-selected="false" data-i="1">Images</button>
+          <button class="tab" role="tab" aria-selected="false" data-i="2">Price and offers</button>
+          <button class="tab" role="tab" aria-selected="false" data-i="3">Stock and orders</button>
+        </div>
+        <div class="panel" id="panel" role="tabpanel" style="margin-top:16px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="nums">
+  <div class="wrap numg">
+    <div><b>5,000+</b><span>listings managed</span></div>
+    <div><b>100+</b><span>stores managed</span></div>
+    <div><b>3 years</b><span>of hands-on e-commerce work</span></div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap agrid">
+    <div>
+      <h2>A store manager who works like part of your team.</h2>
+      <p>I manage online stores end to end: product catalogues, listing SEO, inventory, orders and promotions across Etsy, eBay, Shopify and Amazon Global.</p>
+      <p>I pair that with content, social media and paid campaigns on Meta and Google, so your products get found and your brand keeps showing up. I work independently in a remote setup, aligned with US business hours.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Based in</dt><dd>Surat, Gujarat, India</dd></div>
+      <div><dt>Availability</dt><dd>Remote, full-time. Night shift aligned with US hours, Mon–Fri</dd></div>
+      <div><dt>Languages</dt><dd>English, Hindi, Gujarati</dd></div>
+      <div><dt>Education</dt><dd>B.Com, Maharaja Krishnakumarsinhji Bhavnagar University</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="services" class="svc">
+  <div class="wrap">
+    <h2>Three ways I help you grow.</h2>
+    <div class="bento">
+      <article class="sc big">
+        <h3>E-commerce management</h3>
+        <ul>
+          <li>Store and catalogue management on Shopify, Etsy, eBay and Amazon Global</li>
+          <li>Listing creation with marketplace SEO and keywords</li>
+          <li>Inventory monitoring and order coordination</li>
+          <li>Sales and performance reporting</li>
+        </ul>
+      </article>
+      <article class="sc">
+        <h3>Social media management</h3>
+        <ul>
+          <li>Content planning and consistent posting</li>
+          <li>Branded creatives and captions</li>
+          <li>Profile optimization and audience engagement</li>
+        </ul>
+      </article>
+      <article class="sc">
+        <h3>Performance marketing</h3>
+        <ul>
+          <li>Meta Ads and Google Ads campaigns</li>
+          <li>Seasonal offers, discounts and promotional pricing</li>
+          <li>Traffic and conversion analysis</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How a new store gets going with me.</h2>
+    <ol class="steps">
+      <li><h3>Audit</h3><p>I review your catalogue, listings and current traffic.</p></li>
+      <li><h3>Build</h3><p>Titles, descriptions, images and keywords get rewritten and organized.</p></li>
+      <li><h3>Promote</h3><p>Social content and Meta or Google campaigns bring in visitors.</p></li>
+      <li><h3>Report</h3><p>You get clear updates on sales, traffic and what to change next.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="experience" style="padding-top:0">
+  <div class="wrap">
+    <h2>Where I’ve worked.</h2>
+    <div class="job">
+      <div>
+        <h3>E-commerce Executive</h3>
+        <div class="meta">RV Enterprises, Surat, Gujarat<br>3 years</div>
+      </div>
+      <ul>
+        <li>Managed product catalogues across Etsy, eBay, Shopify and Amazon Global with consistent information, pricing and presentation.</li>
+        <li>Created and optimized listings with accurate titles, descriptions, images and keywords to improve marketplace visibility.</li>
+        <li>Monitored inventory, reviewed orders and coordinated fulfilment with internal teams.</li>
+        <li>Supported Meta Ads, Google Ads, seasonal offers and discounts, and analysed sales and traffic data to improve conversion.</li>
+      </ul>
+    </div>
+    <div class="skills" aria-label="Skills">
+      <span>Listing optimization</span><span>Marketplace SEO</span><span>Keyword research</span><span>Catalogue management</span><span>Inventory management</span><span>Meta Ads</span><span>Google Ads</span><span>Content marketing</span><span>Social media management</span><span>Sales reporting</span>
+    </div>
+  </div>
+</section>
+<section id="audit" class="audit">
+  <div class="wrap">
+    <div class="abox">
+      <div>
+        <h2>Free mini audit of your store.</h2>
+        <p>Send me your Etsy, eBay, Shopify or Amazon store link. I’ll reply with 3 improvements you can make.</p>
+      </div>
+      <div class="btns">
+        <a class="btn wa" href="https://wa.me/918141200996?text=Hi%20Vikibhai%2C%20here%20is%20my%20store%20link%20for%20the%20free%20mini%20audit%3A%20">Send my store link on WhatsApp</a>
+        <a class="btn b3" href="mailto:tankviki8454@gmail.com?subject=Free%20store%20audit&amp;body=My%20store%20link%3A%20">Or email me the link</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact" class="contact">
+  <div class="wrap">
+    <h2>Let’s grow your store together.</h2>
+    <p>Open to remote, full-time roles and freelance projects in e-commerce, social media and performance marketing.</p>
+    <div class="btns">
+      <a class="btn b1" href="mailto:tankviki8454@gmail.com?subject=Hello%20Vikibhai"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Mail me: tankviki8454@gmail.com</a>
+      <a class="btn b2" href="tel:+918141200996">+91 8141200996</a>
+      <a class="btn b2" href="https://wa.me/918141200996">WhatsApp</a>
+      <a class="btn b2" href="https://www.linkedin.com/in/vicky-prajapati-046608226" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><rect x="7" y="10" width="2" height="7.5" fill="currentColor" stroke="none"/><circle cx="8" cy="7.2" r="1.2" fill="currentColor" stroke="none"/><path d="M11.800 17.500V10h2v1c.6-.8 1.500-1.200 2.500-1.200 2 0 3 1.300 3 3.400v4.300h-2v-3.900c0-1.100-.5-1.700-1.500-1.700s-1.500.7-1.500 1.800v3.800z" fill="currentColor" stroke="none" transform="translate(-1.500 0)"/></svg>LinkedIn</a>
+      <a class="btn b2" href="https://www.instagram.com/vikitank" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.200" cy="6.800" r="1.200" fill="currentColor" stroke="none"/></svg>@vikitank</a>
+    </div>
+    <div class="foot">© Vikibhai Lavjibhai Tank, Surat, Gujarat, India</div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/918141200996?text=Hi%20Vikibhai" aria-label="Chat with Vikibhai on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.200 2.200 1.300.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.100.1.700-.1 1.300Z"/></svg>WhatsApp</a>
+<script>
+(function(){
+var d=[
+["Title and keywords","I write accurate titles and descriptions and research the keywords buyers actually search, so each listing is easier to find on its marketplace."],
+["Images","Photos and creatives are chosen and presented consistently across every store, so the whole catalogue looks like one brand."],
+["Price and offers","I keep pricing consistent across channels and set up seasonal offers, discounts and promotional pricing."],
+["Stock and orders","I watch inventory, review incoming orders and coordinate fulfilment with the team so nothing sells that you can’t ship."]];
+var p=document.getElementById('panel'),t=document.querySelectorAll('.tab');
+function show(i){
+  t.forEach(function(b,j){b.setAttribute('aria-selected',String(i===j));b.tabIndex=i===j?0:-1});
+  p.innerHTML='';var h=document.createElement('h3');h.textContent=d[i][0];var q=document.createElement('p');q.textContent=d[i][1];p.appendChild(h);p.appendChild(q);
+}
+t.forEach(function(b,i){
+  b.addEventListener('click',function(){show(i)});
+  b.addEventListener('keydown',function(e){
+    var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;
+    if(n===null)return;n=(n+t.length)%t.length;show(n);t[n].focus();
+  });
+});
+show(0);
+})();
+</script>
+</body>
+</html>
